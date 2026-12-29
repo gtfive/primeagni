@@ -1,0 +1,9 @@
+score = 15
+
+# 1. Seedha comparison check (output True ya False aayega)
+print(score == 15)   # True (barabar hai)
+print(score > 20)    # False (bada nahi hai)
+if score >= 10:
+    print("Pass")
+else:
+    print("Fail")
